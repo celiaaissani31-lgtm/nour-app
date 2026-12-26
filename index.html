@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f0e7">
+  <meta name="description" content="NOUR — apprendre, comprendre, méditer et avancer à son rythme.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>NOUR — La connaissance qui nourrit la foi</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="crescent">☾</span><div><strong>NOUR</strong><small>La connaissance qui nourrit la foi</small></div></div>
+    <button class="profile" aria-label="Choisir le profil" id="profileBtn">Adulte⌄</button>
+  </header>
+
+  <main>
+    <section class="view active" id="home">
+      <div class="welcome">
+        <p class="eyebrow">ASSALAMOU ALAYKOUM</p>
+        <h1>Un pas après l’autre,<br><em>vers la connaissance.</em></h1>
+        <p>Prends un moment pour lire, apprendre et méditer.</p>
+        <div class="daily"><span>✦</span><div><b>Ton intention du jour</b><small>Apprendre une chose et prendre le temps d'y réfléchir.</small></div></div>
+      </div>
+      <h2>Que souhaites-tu faire aujourd’hui ?</h2>
+      <div class="tiles">
+        <button class="tile" data-go="quran"><span>۞</span><b>Lire le Coran</b><small>Versets et méditation</small></button>
+        <button class="tile" data-go="stories"><span>✧</span><b>Découvrir une histoire</b><small>Les prophètes face aux épreuves</small></button>
+        <button class="tile" data-go="dhikr"><span>◉</span><b>Faire du dhikr</b><small>Un moment de rappel</small></button>
+        <button class="tile" data-go="learn"><span>❋</span><b>Apprendre</b><small>Quiz et connaissances</small></button>
+      </div>
+      <div class="quote"><span class="eyebrow">UN RAPPEL</span><p>« C’est par le rappel d’Allah que les cœurs se tranquillisent. »</p><small>Coran, sourate Ar-Ra'd (13:28) — traduction du sens</small></div>
+    </section>
+
+    <section class="view" id="stories">
+      <p class="eyebrow">LES PROPHÈTES FACE AUX ÉPREUVES</p>
+      <h1>Leurs histoires,<br><em>leurs invocations.</em></h1>
+      <p class="intro">Découvre les récits mentionnés dans le Coran, les invocations qui y sont rapportées et les enseignements à méditer.</p>
+      <div id="storyList" class="story-list"></div>
+      <article id="storyDetail" class="detail hidden"></article>
+    </section>
+
+    <section class="view" id="quran">
+      <p class="eyebrow">LE CORAN</p><h1>Lire et <em>méditer.</em></h1>
+      <div class="notice">Cette première maquette propose des références pour retrouver les passages. Le texte complet, les récitations et les traductions seront intégrés après vérification des sources et des licences.</div>
+      <div class="verse-card"><span class="eyebrow">SOURATE AL-ANKABUT · 29:69</span><p class="arabic">وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا</p><p>« Quant à ceux qui font des efforts pour Notre cause, Nous les guiderons certes sur Nos sentiers. »</p><small>Traduction du sens — retrouver le verset dans une édition vérifiée du Coran.</small></div>
+      <a class="external" href="https://quran.com/29/69" target="_blank" rel="noopener">Lire le passage sur Quran.com ↗</a>
+    </section>
+
+    <section class="view" id="dhikr">
+      <p class="eyebrow">UN MOMENT DE RAPPEL</p><h1>Le dhikr, <em>à ton rythme.</em></h1>
+      <div class="dhikr-card">
+        <p class="arabic">سُبْحَانَ اللَّهِ</p><p>SubhanAllah</p><small>Gloire et pureté à Allah</small>
+        <div class="counter" id="count">0</div>
+        <button class="count-btn" id="countBtn">Compter un dhikr</button>
+        <button class="reset" id="resetBtn">Réinitialiser</button>
+      </div>
+      <p class="muted">Un compteur simple pour accompagner ton rappel. Il ne remplace pas les adhkar transmis avec leurs références.</p>
+    </section>
+
+    <section class="view" id="learn">
+      <p class="eyebrow">APPRENDRE ET COMPRENDRE</p><h1>Avancer avec <em>curiosité.</em></h1>
+      <div class="learn-card"><b>Les bases de la foi</b><p>Un parcours pédagogique sera ajouté : piliers de l’islam, piliers de la foi, prière, ablutions et vocabulaire arabe.</p><span>À construire dans la prochaine version</span></div>
+      <div class="learn-card"><b>L’espace enfants</b><p>Des histoires adaptées aux 6–9 ans, des activités et des quiz avec un espace parent.</p><span>À construire dans la prochaine version</span></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav active" data-tab="home"><span>⌂</span>Accueil</button>
+    <button class="nav" data-tab="quran"><span>۞</span>Coran</button>
+    <button class="nav" data-tab="stories"><span>✧</span>Histoires</button>
+    <button class="nav" data-tab="dhikr"><span>◉</span>Dhikr</button>
+    <button class="nav" data-tab="learn"><span>❋</span>Apprendre</button>
+  </nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
